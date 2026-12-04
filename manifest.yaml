@@ -1,0 +1,64 @@
+# Skill Manifest - dianleida-skill
+# 可选文件：供支持 manifest 的技能市场 / 客户端读取元数据。不符合规范的客户端会忽略它，不影响 SKILL.md 生效。
+
+name: dianleida-skill
+version: 1.1.0
+slug: dianleida-skill
+description: "店雷达 1688 选品：调用 dld/店雷达 MCP 查询 1688 商品、热销榜单、类目、供应商与以图搜同款，输出带商品图和 1688 链接的选品结果。用户提到 1688 找货、选品、爆款、热销榜、类目、供应商评估、图片找货或店雷达时使用。"
+
+category: business-operations
+
+# 触发词 - 覆盖用户的自然语言表达
+triggers:
+  - "1688选品"
+  - "1688商品搜索"
+  - "1688找货"
+  - "1688找货源"
+  - "1688批发选品"
+  - "1688热销榜"
+  - "1688商品分析"
+  - "1688类目"
+  - "dld"
+  - "店雷达"
+  - "dianleida"
+  - "1688爆款"
+  - "1688代发"
+  - "找1688商品"
+  - "1688供应商"
+  - "1688销量"
+  - "批发选品"
+  - "dianleida skill"
+  - "店雷达选品"
+  - "1688图片找货"
+  - "以图搜货"
+  - "图片找货"
+  - "图片寻源"
+
+# 标签 - 用于市场搜索和分类
+tags:
+  - 1688
+  - 选品
+  - 店雷达
+  - dld
+  - 批发
+  - 电商
+  - 商品分析
+  - 热销榜单
+  - 一件代发
+  - 货源
+  - MCP
+
+# 依赖的 MCP 连接器
+dependencies:
+  mcp:
+    - name: "店雷达 MCP"
+      label: "dld"
+      required: true
+      website: "https://www.dianleida.net/mcp"
+      docs: "https://www.dianleida.net/mcp/docs/"
+
+# 作者信息
+author:
+  name: "dianleida"
+  website: "https://www.dianleida.net"
+
