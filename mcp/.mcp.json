@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "dianleida-1688": {
+      "type": "http",
+      "url": "https://mcp.dianleida.net/mcp",
+      "auth_type": "api_key"
+    }
+  }
+}
