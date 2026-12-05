@@ -1,0 +1,10 @@
+{
+  "server_key": "dianleida-1688",
+  "display_name": "Dianleida 1688 Product Search",
+  "display_name_cn": "店雷达 1688 商品搜索",
+  "description": "1688 商品搜索、以图搜款、店铺排名、热销榜单等电商选品工具，助力跨境卖家快速找到优质货源。",
+  "version": "1.0.0",
+  "provider_name": "店雷达",
+  "category_code": "ecommerce",
+  "tags": ["1688", "商品搜索", "以图搜款", "选品", "电商", "跨境"]
+}
